@@ -1,0 +1,16 @@
+{
+  "deployer": "0xF5A99ef4c850f28Ae731a50ecb5dd8A9d4BcbBb6",
+  "chainIds": {
+    "baseSepolia": 84532,
+    "lasna": 5318007
+  },
+  "feed": "0x52bA61438099f150F8b5cDb5d1dE5EEc68778e7D",
+  "txs": {
+    "feedDeploy": "(nonce 22, first run — interrupted before it could be recorded)",
+    "reactiveDeploy": "0xdc3d4e999db242831478ee7a5b4ede37079174d2b9bfee332449a419071e2e9a",
+    "vaultDeploy": "0x31de41a9ecd63ae044c995bc913ffc2d2d9003e05d4d53c38d047117062a39cf",
+    "setRecipient": "0xc963b8a37f8e2c10851ebc66ff6e5d003881192c2ae2edddf4812b3921f0e9be"
+  },
+  "reactive": "0xbd476a67871fa811ACA7F0a66267a35Bb463F6d8",
+  "vault": "0x131F8B164d582396A2b71b24e05EF33599Ef0B0b"
+}
