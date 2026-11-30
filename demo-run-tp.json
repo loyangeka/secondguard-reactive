@@ -1,0 +1,39 @@
+{
+  "steps": [
+    {
+      "label": "rearm()",
+      "tx": "0x85bb595fbc6561c2d61507e1dcd02bd17901a45c55b97978cea1f22c84f4e896"
+    },
+    {
+      "label": "openPosition(100)",
+      "tx": "0x9d2b4dd520e0c1aaf55d343e132d1838a814626552e17a7a513e457151a4729a"
+    },
+    {
+      "label": "setPrice(100) in band",
+      "tx": "0x09a7ea65bb00b8f60454020c688c3456ab5e76cdc49b08ce2f107f3431636453"
+    },
+    {
+      "label": "guard state after in-band price",
+      "reactions": 4,
+      "fired": false,
+      "positionOpen": true
+    },
+    {
+      "label": "setPrice(131) BREACH TP",
+      "tx": "0x68a0eb51fe65c2b20027744a7e784ed8c19ae8b8a079672ae2f154e6f0af345e",
+      "originTimestamp": 1796052463
+    }
+  ],
+  "result": {
+    "exitPrice": 131,
+    "exitReason": 2,
+    "latencySecondsVault": 2,
+    "originTx": "0x68a0eb51fe65c2b20027744a7e784ed8c19ae8b8a079672ae2f154e6f0af345e",
+    "originTimestamp": 1796052463,
+    "guardTriggeredTx": "0x05d989874c8ed7169ea371a4fd44f981ddcd0e3f4218c61832f7b65cdd4b6d2e",
+    "guardTriggeredTimestamp": 1796052463,
+    "callbackTx": "0xc80b655144d456368c14f87a58a7bc7268044dde62499f2009191f0a3129e9a8",
+    "callbackTimestamp": 1796052465,
+    "latencySecondsBlocks": 2
+  }
+}
